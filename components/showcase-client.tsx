@@ -1392,7 +1392,7 @@ function RoadmapSection() {
             Open Dashboard →
           </a>
           <a
-            href="https://github.com/saifsoub/ajel-live-crisis-app"
+            href="https://github.com/s-os-agency/ajel-live-crisis-app"
             target="_blank"
             rel="noopener noreferrer"
             className="secondary-btn"
